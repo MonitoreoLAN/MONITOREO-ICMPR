@@ -51,7 +51,7 @@ Aplicación construida en **Flask**, con scheduler integrado para ejecutar escan
 3.- Clonar el repositorio
     apt install git
     
-    git clone https://github.com/MonitoreoLAN/MONITOREO-ICMP.git 
+    git clone https://github.com/MonitoreoLAN/MONITOREO-ICMPR.git 
 
 
 
